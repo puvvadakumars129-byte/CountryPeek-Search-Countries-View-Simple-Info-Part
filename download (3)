@@ -1,0 +1,5 @@
+// Favourites — implemented in Part 5
+function Favourites() {
+  return null
+}
+export default Favourites
